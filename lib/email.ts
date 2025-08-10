@@ -1,8 +1,8 @@
 import nodemailer from "nodemailer"
 
 // Create reusable transporter object using SMTP transport
-const transporter = nodemailer.createTransporter({
-  host: process.env.SMTP_HOST || "godgearsham52.gmail.com",
+const transporter = nodemailer.createTransport({
+  host: process.env.SMTP_HOST || "smtp.gmail.com",
   port: Number.parseInt(process.env.SMTP_PORT || "587"),
   secure: false, // true for 465, false for other ports
   auth: {
